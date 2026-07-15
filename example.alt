@@ -1,0 +1,3 @@
+set a as [1, 2, 3, "Hi", "Let Me Know"]
+for any in a, do:
+  print any
